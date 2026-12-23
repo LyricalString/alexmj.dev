@@ -12,14 +12,14 @@
     "typecheck": "bunx tsgo --noEmit"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.2",
-    "@studio-freight/lenis": "^1.0.42",
+    "@astrojs/sitemap": "3.7.2",
+    "@studio-freight/lenis": "1.0.42",
     "astro": "6.1.9",
-    "gsap": "^3.15.0"
+    "gsap": "3.15.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^1.9.4",
-    "@typescript/native-preview": "^7.0.0-dev.20250502.1",
-    "playwright": "^1.59.1"
+    "@biomejs/biome": "1.9.4",
+    "@typescript/native-preview": "7.0.0-dev.20260503.1",
+    "playwright": "1.59.1"
   }
 }

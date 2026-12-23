@@ -7,3 +7,6 @@
 #
 # Unit: seconds. 3 days = 259200.
 minimumReleaseAge = 259200
+
+# `bun add` writes the exact version, never a range.
+exact = true

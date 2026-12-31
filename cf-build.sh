@@ -16,4 +16,4 @@ echo "→ Compiling CV"
 bash cv/build.sh
 
 echo "→ Astro build"
-npx astro@6.1.9 build
+npx astro@7.2.8 build

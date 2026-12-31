@@ -34,7 +34,7 @@ Heredadas de `~/.claude-profiles/konar/CLAUDE.md`:
 
 ## Stack
 
-- **Framework:** Astro 6.1.9 + TypeScript, output `static`. Sin JS framework adicional.
+- **Framework:** Astro 7.2.8 + TypeScript, output `static`. Sin JS framework adicional.
 - **Runtime:** Bun (lockfile `bun.lock`) — el script `bun run build` ejecuta `bun run cv && astro build`.
 - **Build CI:** Cloudflare Pages corre `bash cf-build.sh` (descarga typst pinned + regenera PDF + `npx astro build`). Push-to-deploy desde `main`.
 - **Sitemap:** `@astrojs/sitemap` genera `sitemap-index.xml` + `sitemap-0.xml` al build. `public/robots.txt` lo anuncia. Registrado en GSC como `sc-domain:alexmj.dev`.
